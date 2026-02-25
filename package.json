@@ -1,0 +1,32 @@
+{
+  "name": "btc-trading-backend",
+  "version": "1.0.0",
+  "description": "Bitcoin Trading Analysis Backend with Next.js",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "cron": "node scripts/cron-runner.js"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/react": "^18.2.43",
+    "@types/cors": "^2.8.17",
+    "@types/node-telegram-bot-api": "^0.64.6",
+    "typescript": "^5.3.3",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "14.1.0"
+  }
+}
